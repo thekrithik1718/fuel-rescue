@@ -1,6 +1,6 @@
 # ⛽ Fuel Rescue — Emergency Doorstep Fuel Delivery Platform
 
-> **World-Class, Production-Quality On-Demand Roadside Assistance MVP**  
+> **On-Demand Roadside Assistance MVP**  
 > Combines the instant convenience of quick-commerce platforms (*Blinkit, Zepto*) with the real-time dispatch and GPS tracking experience of ride-hailing networks (*Uber, Rapido*).
 
 ---
